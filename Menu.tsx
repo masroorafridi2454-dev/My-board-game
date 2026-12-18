@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { HOW_TO_PLAY, RULES } from '../content';
-import type { Settings } from '../hooks/useSettings';
+import { HOW_TO_PLAY, RULES } from './content';
+import type { Settings } from './useSettings';
 
 interface Props {
   continueClassic: boolean;
