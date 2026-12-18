@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { applyMove } from '../gameState';
+import { applyMove } from './gameState';
 import { at, dests, find, game, list, movesOf } from './helpers';
 
 describe('King movement', () => {
