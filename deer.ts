@@ -1,6 +1,6 @@
-import type { GameState, Move, Piece } from '../types';
-import { landing } from '../protection';
-import { pieceAt } from '../board';
+import type { GameState, Move, Piece } from './types';
+import { landing } from './protection';
+import { pieceAt } from './board';
 import { mv } from './helpers';
 
 /** Exactly 3 squares diagonally, no jumping. */
