@@ -1,5 +1,5 @@
-import type { GameState, Move } from '../types';
-import { applyMove } from '../gameState';
+import type { GameState, Move } from './types';
+import { applyMove } from './gameState';
 
 /**
  * Analysis tree: every node is a full position produced by the real `applyMove` from its parent,
