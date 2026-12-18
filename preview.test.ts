@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { applyMove, createGame } from '../gameState';
-import { legalMoves } from '../movement';
-import { previewMove } from '../analysis';
+import { applyMove, createGame } from './gameState';
+import { legalMoves } from './movement';
+import { previewMove } from './analysis';
 import { at, find, game } from './helpers';
 
 const texts = (p: ReturnType<typeof previewMove>) => p!.lines.map((l) => `${l.tone}:${l.text}`).join('\n');
