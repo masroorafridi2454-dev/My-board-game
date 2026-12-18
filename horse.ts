@@ -1,8 +1,8 @@
-import type { GameState, Move, Piece } from '../types';
-import { forward } from '../coordinates';
-import { landing } from '../protection';
-import { pieceAt } from '../board';
-import { RULES } from '../config';
+import type { GameState, Move, Piece } from './types';
+import { forward } from './coordinates';
+import { landing } from './protection';
+import { pieceAt } from './board';
+import { RULES } from './config';
 import { mv, ringOpen } from './helpers';
 
 /** White Horse's semicircle (rows ahead, columns +/-), rotated for Brown. */
