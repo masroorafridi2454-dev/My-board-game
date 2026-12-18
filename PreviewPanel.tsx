@@ -1,4 +1,4 @@
-import type { MovePreview } from '../engine/analysis';
+import type { MovePreview } from './engine/analysis';
 
 const MARK = { good: '✓', warn: '⚠', info: '•' } as const;
 
