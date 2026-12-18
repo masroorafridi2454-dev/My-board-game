@@ -1,9 +1,9 @@
-import type { GameState, MoveKind, Piece, PieceType, Side } from '../types';
-import { ROAD, THRONE, name } from '../coordinates';
-import { legalMoves } from '../movement';
-import { isAttacked } from '../movement/king';
-import { resolveMove } from '../specialMoves';
-import { pieceAt } from '../board';
+import type { GameState, MoveKind, Piece, PieceType, Side } from './types';
+import { ROAD, THRONE, name } from './coordinates';
+import { legalMoves } from './movement';
+import { isAttacked } from './movement/king';
+import { resolveMove } from './specialMoves';
+import { pieceAt } from './board';
 
 export interface PieceRef { id: number; side: Side; type: PieceType; square: string }
 const ref = (p: Piece): PieceRef => ({ id: p.id, side: p.side, type: p.type, square: name(p.row, p.col) });
