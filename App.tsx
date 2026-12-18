@@ -4,11 +4,11 @@ import MatchView from './MatchView';
 import Menu from './Menu';
 import SandboxView from './SandboxView';
 import OnlineView from './OnlineView';
-import { useSettings } from './hooks/useSettings';
-import { createGame } from './engine/gameState';
-import { SAVE_KEY, clearGame, loadGame } from './engine/storage';
-import { buildGame, classicPosition, type Position } from './engine/position';
-import { FREESTYLE_SAVE_KEY, loadStart, saveStart } from './engine/positionStorage';
+import { useSettings } from './useSettings';
+import { createGame } from './gameState';
+import { SAVE_KEY, clearGame, loadGame } from './storage';
+import { buildGame, classicPosition, type Position } from './position';
+import { FREESTYLE_SAVE_KEY, loadStart, saveStart } from './positionStorage';
 import type { Side } from './engine/types';
 
 type Screen = 'menu' | 'classic' | 'edit' | 'freestyle' | 'sandbox' | 'online';
