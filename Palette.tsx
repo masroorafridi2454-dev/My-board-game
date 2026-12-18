@@ -1,5 +1,5 @@
-import type { PieceType, Side } from '../engine/types';
-import { PIECE_TYPES, SYMBOL } from '../engine/pieces';
+import type { PieceType, Side } from './types';
+import { PIECE_TYPES, SYMBOL } from './pieces';
 
 export interface PaletteSel { type: PieceType; side: Side }
 
