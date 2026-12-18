@@ -1,8 +1,8 @@
-import type { GameState, Piece } from '../types';
-import { legalMoves } from '../movement';
-import { isAttacked } from '../movement/king';
-import { isZoned } from '../protection';
-import { pieceAt } from '../board';
+import type { GameState, Piece } from './types';
+import { legalMoves } from './movement';
+import { isAttacked } from './movement/king';
+import { isZoned } from './protection';
+import { pieceAt } from './board';
 
 export interface BlockedSquare { row: number; col: number; reason: string }
 
