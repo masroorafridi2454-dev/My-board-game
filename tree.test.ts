@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { applyMove, createGame } from '../gameState';
-import { legalMoves } from '../movement';
+import { applyMove, createGame } from './gameState';
+import { legalMoves } from './movement';
 import {
   createTree, goBack, goForward, goRoot, goTo, lineText, pathTo, playInTree, siblings, summarizePosition,
-} from '../analysis';
+} from './analysis';
 import { find, game } from './helpers';
 
 const play = (t: ReturnType<typeof createTree>, from: string, to: string) => {
