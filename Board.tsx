@@ -1,9 +1,9 @@
 import type { ReactElement } from 'react';
-import type { GameState, Move } from '../engine/types';
-import { name, territory } from '../engine/coordinates';
-import { pieceAt } from '../engine/board';
-import type { LastMove } from '../hooks/useGame';
-import type { BlockedSquare } from '../engine/analysis';
+import type { GameState, Move } from './types';
+import { name, territory } from './coordinates';
+import { pieceAt } from './board';
+import type { LastMove } from './useGame';
+import type { BlockedSquare } from './analysis';
 import Piece from './Piece';
 import Square from './Square';
 
