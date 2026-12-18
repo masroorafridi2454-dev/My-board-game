@@ -2,12 +2,12 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import Board from './Board';
 import PlayerBar from './GameHeader';
 import MoveHistory from './MoveHistory';
-import { defaultWsUrl, useOnlineGame } from '../hooks/useOnlineGame';
-import { legalMoves } from '../engine/movement';
-import { pieceAt } from '../engine/board';
-import { isCode } from '../online/protocol';
-import { loadStart } from '../engine/positionStorage';
-import type { Side } from '../engine/types';
+import { defaultWsUrl, useOnlineGame } from './useOnlineGame';
+import { legalMoves } from './movement';
+import { pieceAt } from './board';
+import { isCode } from './protocol';
+import { loadStart } from './positionStorage';
+import type { Side } from './types';
 
 interface Props {
   hints: boolean;
