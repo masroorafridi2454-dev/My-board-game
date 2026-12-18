@@ -1,10 +1,10 @@
-import type { GameState, Move, Piece } from '../types';
-import { applyMove, applyValidatedMove } from '../gameState';
-import { legalMoves } from '../movement';
-import { pieceAt } from '../board';
+import type { GameState, Move, Piece } from './types';
+import { applyMove, applyValidatedMove } from './gameState';
+import { legalMoves } from './movement';
+import { pieceAt } from './board';
 import { fastScoreForMover } from './evaluate';
 import { VALUE } from './weights';
-import { name } from '../coordinates';
+import { name } from './coordinates';
 
 /**
  * Alpha-beta search over the real rules: every move comes from `legalMoves` and every position from the
