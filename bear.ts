@@ -1,6 +1,6 @@
-import type { GameState, Move, Piece } from '../types';
-import { forward } from '../coordinates';
-import { landing } from '../protection';
+import type { GameState, Move, Piece } from './types';
+import { forward } from './coordinates';
+import { landing } from './protection';
 import { mv } from './helpers';
 
 /** Five fixed squares from the supplied diagram; the Bear jumps. Brown is rotated 180 degrees. */
