@@ -1,7 +1,7 @@
-import type { GameState, Move, Piece } from '../types';
-import { inBoard } from '../coordinates';
-import { isZoned } from '../protection';
-import { pieceAt } from '../board';
+import type { GameState, Move, Piece } from './types';
+import { inBoard } from './coordinates';
+import { isZoned } from './protection';
+import { pieceAt } from './board';
 import { mv } from './helpers';
 
 /** Moves anywhere within its own 3x3 range, onto empty squares only (it cannot capture). */
