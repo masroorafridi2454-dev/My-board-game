@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
-import type { Piece as P } from '../engine/types';
-import { SYMBOL } from '../engine/pieces';
+import type { Piece as P } from './types';
+import { SYMBOL } from './pieces';
 
 interface Props {
   piece: P;
