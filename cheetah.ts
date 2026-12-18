@@ -1,5 +1,5 @@
-import type { GameState, Move, Piece } from '../types';
-import { landing } from '../protection';
+import type { GameState, Move, Piece } from './types';
+import { landing } from './protection';
 import { mv } from './helpers';
 
 const KNIGHT: [number, number][] = [[1, 2], [2, 1], [-1, 2], [-2, 1], [1, -2], [2, -1], [-1, -2], [-2, -1]];
