@@ -1,14 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import Board from './Board';
 import Palette, { type PaletteSel } from './Palette';
-import type { GameState, Piece, Side } from '../engine/types';
-import { pieceAt } from '../engine/board';
-import { name } from '../engine/coordinates';
+import type { GameState, Piece, Side } from './types';
+import { pieceAt } from './board';
+import { name } from './coordinates';
 import {
   classicPosition, movePiece, placePiece, remaining, removePiece, toPosition, validateForMatch, withIds,
   type EditResult, type Position,
-} from '../engine/position';
-import { deletePosition, listPositions, loadDraft, saveDraft, savePosition, type SavedPosition } from '../engine/positionStorage';
+} from './position';
+import { deletePosition, listPositions, loadDraft, saveDraft, savePosition, type SavedPosition } from './positionStorage';
 
 interface Props { onStart: (pos: Position, first: Side) => void; onMenu: () => void }
 
