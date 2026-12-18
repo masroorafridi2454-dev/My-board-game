@@ -1,9 +1,9 @@
 import { useState } from 'react';
-import FreestyleEditor from './components/FreestyleEditor';
-import MatchView from './components/MatchView';
-import Menu from './components/Menu';
-import SandboxView from './components/SandboxView';
-import OnlineView from './components/OnlineView';
+import FreestyleEditor from './FreestyleEditor';
+import MatchView from './MatchView';
+import Menu from './Menu';
+import SandboxView from './SandboxView';
+import OnlineView from './OnlineView';
 import { useSettings } from './hooks/useSettings';
 import { createGame } from './engine/gameState';
 import { SAVE_KEY, clearGame, loadGame } from './engine/storage';
