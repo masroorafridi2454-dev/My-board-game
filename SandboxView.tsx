@@ -4,16 +4,16 @@ import MoveHistory from './MoveHistory';
 import AnalysisPanel from './AnalysisPanel';
 import PreviewPanel from './PreviewPanel';
 import AnalysisView from './AnalysisView';
-import type { Move } from '../engine/types';
-import { blockedSquares, previewMove } from '../engine/analysis';
+import type { Move } from './types';
+import { blockedSquares, previewMove } from './analysis';
 import Palette, { type PaletteSel } from './Palette';
-import { pieceAt } from '../engine/board';
-import { name } from '../engine/coordinates';
-import { remaining, toPosition } from '../engine/position';
+import { pieceAt } from './board';
+import { name } from './coordinates';
+import { remaining, toPosition } from './position';
 import {
   rangeOf, redo, sandboxAdd, sandboxPlay, sandboxRemove, sandboxReposition, sandboxReset, sandboxSetCharges, sandboxSetTurn,
   startSandbox, undo, type SandboxEdit, type SandboxState,
-} from '../engine/sandbox';
+} from './sandbox';
 
 type Mode = 'play' | 'edit';
 
