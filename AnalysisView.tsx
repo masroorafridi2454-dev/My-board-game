@@ -4,7 +4,7 @@ import AnalysisPanel from './AnalysisPanel';
 import {
   WIN, blockedSquares, createTree, describeLine, discoverFromSearch, evaluate, runSearch, goBack, goForward, goRoot, goTo, lineText, pathTo, playInTree, previewMove, siblings, summarizePosition,
   type AnalysisTree, type Combination, type SearchProgress,
-} from '../engine/analysis';
+} from './analysis';
 import type { GameState, Side } from './types';
 import { legalMoves } from './movement';
 import { pieceAt } from './board';
