@@ -1,8 +1,8 @@
-import type { GameState, Move, MoveKind, Piece } from '../types';
-import { inBoard } from '../coordinates';
-import { landing } from '../protection';
-import { pieceAt } from '../board';
-import { RULES } from '../config';
+import type { GameState, Move, MoveKind, Piece } from './types';
+import { inBoard } from './coordinates';
+import { landing } from './protection';
+import { pieceAt } from './board';
+import { RULES } from './config';
 
 export const mv = (p: Piece, row: number, col: number, kind: MoveKind, dir?: number): Move => ({
   pieceId: p.id, row, col, kind, dir,
