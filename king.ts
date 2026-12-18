@@ -3,7 +3,7 @@ import { ROAD, THRONE } from './coordinates';
 import { isZoned } from './protection';
 import { pieceAt } from './board';
 import { mv } from './helpers';
-import { legalMoves } from './index';
+import { legalMoves } from './movement';
 
 /**
  * Would a King of `side` standing on (r,c) be capturable by an enemy piece?
