@@ -6,12 +6,12 @@ import VictoryModal from './VictoryModal';
 import AnalysisPanel from './AnalysisPanel';
 import PreviewPanel from './PreviewPanel';
 import AnalysisView from './AnalysisView';
-import type { LastMove } from '../hooks/useGame';
-import type { Move } from '../engine/types';
-import { blockedSquares, previewMove } from '../engine/analysis';
-import { name } from '../engine/coordinates';
-import { useGame } from '../hooks/useGame';
-import type { GameState } from '../engine/types';
+import type { LastMove } from './useGame';
+import type { Move } from './types';
+import { blockedSquares, previewMove } from './analysis';
+import { name } from './coordinates';
+import { useGame } from './useGame';
+import type { GameState } from './types';
 
 interface Props {
   subtitle: string;
