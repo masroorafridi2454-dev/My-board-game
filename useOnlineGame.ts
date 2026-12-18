@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import type { GameState, Move, Side } from '../engine/types';
-import type { Position } from '../engine/position';
-import type { ClientMsg, Role, ServerMsg } from '../online/protocol';
-import { name, parse } from '../engine/coordinates';
+import type { GameState, Move, Side } from './types';
+import type { Position } from './position';
+import type { ClientMsg, Role, ServerMsg } from './protocol';
+import { name, parse } from './coordinates';
 import type { LastMove } from './useGame';
 
 export type Link = 'idle' | 'connecting' | 'open' | 'reconnecting' | 'failed';
