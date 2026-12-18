@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
-import type { GameState, Move, MoveKind } from '../engine/types';
-import { createGame, applyMove } from '../engine/gameState';
-import { legalMoves } from '../engine/movement';
-import { SAVE_KEY, loadGame, saveGame } from '../engine/storage';
-import { name } from '../engine/coordinates';
-import { pieceAt } from '../engine/board';
+import type { GameState, Move, MoveKind } from './types';
+import { createGame, applyMove } from './gameState';
+import { legalMoves } from './movement';
+import { SAVE_KEY, loadGame, saveGame } from './storage';
+import { name } from './coordinates';
+import { pieceAt } from './board';
 
 export interface LastMove {
   pieceId: number;
