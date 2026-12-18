@@ -1,7 +1,7 @@
-import type { GameState, Move, Piece, Side } from '../types';
-import { ROAD, THRONE } from '../coordinates';
-import { isZoned } from '../protection';
-import { pieceAt } from '../board';
+import type { GameState, Move, Piece, Side } from './types';
+import { ROAD, THRONE } from './coordinates';
+import { isZoned } from './protection';
+import { pieceAt } from './board';
 import { mv } from './helpers';
 import { legalMoves } from './index';
 
