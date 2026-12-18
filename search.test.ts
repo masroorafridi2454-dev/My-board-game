@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { applyMove, applyValidatedMove, createGame } from '../gameState';
-import { legalMoves } from '../movement';
-import { WIN, allMoves, describeLine, evaluate, fastScoreForMover, hashState, searchGen, runSearch } from '../analysis';
-import type { GameState } from '../types';
+import { applyMove, applyValidatedMove, createGame } from './gameState';
+import { legalMoves } from './movement';
+import { WIN, allMoves, describeLine, evaluate, fastScoreForMover, hashState, searchGen, runSearch } from './analysis';
+import type { GameState } from './types';
 import { find, game } from './helpers';
 
 const run = (s: GameState, opts: Parameters<typeof searchGen>[1], ctl?: { stop: boolean }) => {
