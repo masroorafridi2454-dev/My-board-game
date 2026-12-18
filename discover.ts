@@ -1,6 +1,6 @@
-import type { GameState, HistoryEntry, Side } from '../types';
-import { applyMove } from '../gameState';
-import { ROAD, parse } from '../coordinates';
+import type { GameState, HistoryEntry, Side } from './types';
+import { applyMove } from './gameState';
+import { ROAD, parse } from './coordinates';
 import { analyzePosition } from './threats';
 import { WIN, quietValue, type SearchProgress } from './search';
 import { VALUE } from './weights';
