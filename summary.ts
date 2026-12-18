@@ -1,5 +1,5 @@
-import type { GameState, Side } from '../types';
-import { legalMoves } from '../movement';
+import type { GameState, Side } from './types';
+import { legalMoves } from './movement';
 import { analyzePosition } from './threats';
 
 export interface PositionSummary {
