@@ -1,10 +1,10 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App';
-import './styles/interface.css';
-import './styles/board.css';
-import './styles/pieces.css';
-import './styles/modes.css';
+import './interface.css';
+import './board.css';
+import './pieces.css';
+import './modes.css';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
