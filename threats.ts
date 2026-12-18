@@ -1,7 +1,7 @@
 import type { GameState, MoveKind, Piece, PieceType, Side } from './types';
 import { ROAD, THRONE, name } from './coordinates';
 import { legalMoves } from './movement';
-import { isAttacked } from './movement/king';
+import { isAttacked } from './king';
 import { resolveMove } from './specialMoves';
 import { pieceAt } from './board';
 
