@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
-import type { GameState, Side } from '../engine/types';
-import { analyzePosition, type AttackItem, type KingRoute } from '../engine/analysis';
+import type { GameState, Side } from './types';
+import { analyzePosition, type AttackItem, type KingRoute } from './analysis';
 
 const SN: Record<Side, string> = { W: 'White', B: 'Brown' };
 
