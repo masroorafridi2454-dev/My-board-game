@@ -1,7 +1,7 @@
-import type { GameState, Move, Side } from '../types';
-import { applyMove } from '../gameState';
-import { legalMoves } from '../movement';
-import { foe } from '../coordinates';
+import type { GameState, Move, Side } from './types';
+import { applyMove } from './gameState';
+import { legalMoves } from './movement';
+import { foe } from './coordinates';
 import { analyzePosition, type AttackItem } from './threats';
 
 export interface PreviewLine { tone: 'good' | 'warn' | 'info'; text: string }
