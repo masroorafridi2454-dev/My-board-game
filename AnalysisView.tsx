@@ -5,11 +5,11 @@ import {
   WIN, blockedSquares, createTree, describeLine, discoverFromSearch, evaluate, runSearch, goBack, goForward, goRoot, goTo, lineText, pathTo, playInTree, previewMove, siblings, summarizePosition,
   type AnalysisTree, type Combination, type SearchProgress,
 } from '../engine/analysis';
-import type { GameState, Side } from '../engine/types';
-import { legalMoves } from '../engine/movement';
-import { pieceAt } from '../engine/board';
-import { foe, name } from '../engine/coordinates';
-import type { LastMove } from '../hooks/useGame';
+import type { GameState, Side } from './types';
+import { legalMoves } from './movement';
+import { pieceAt } from './board';
+import { foe, name } from './coordinates';
+import type { LastMove } from './useGame';
 
 const SN: Record<Side, string> = { W: 'White', B: 'Brown' };
 const MAX_PINS = 3;
