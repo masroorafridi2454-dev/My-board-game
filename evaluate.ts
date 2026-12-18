@@ -1,7 +1,7 @@
-import type { GameState, Move, Side } from '../types';
-import { ROAD, THRONE, foe } from '../coordinates';
-import { legalMoves } from '../movement';
-import { pieceAt } from '../board';
+import type { GameState, Move, Side } from './types';
+import { ROAD, THRONE, foe } from './coordinates';
+import { legalMoves } from './movement';
+import { pieceAt } from './board';
 import { VALUE, WEIGHTS } from './weights';
 
 /** Positive = better for White. An estimate of strategic advantage, never a certainty. */
