@@ -1,5 +1,5 @@
-import type { GameState, Move, Piece } from '../types';
-import { landing } from '../protection';
+import type { GameState, Move, Piece } from './types';
+import { landing } from './protection';
 import { mv, ORTHO, ringOpen, slide } from './helpers';
 import { sprayMoves } from './spray';
 
